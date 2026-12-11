@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>すきま暮らし｜狭い部屋の収納メモ</title>
+<meta name="description" content="狭いキッチン・部屋の収納を、サイズと仕様で選ぶためのメモ。買う前に測るポイントと比較の基準をまとめています。">
+<link rel="stylesheet" href="style.css"></head><body>
+<header class="site-header">
+<div class="header-inner">
+<a class="logo" href="index.html"><img src="assets/icon.png" alt="">すきま暮らし</a>
+<p class="catch">狭い部屋を、もっと広く使う。</p>
+<nav class="nav">
+<button type="button" data-filter="kitchen">キッチン収納</button>
+<button type="button" data-filter="washroom">洗面所収納</button>
+<button type="button" data-filter="entrance">玄関収納</button>
+<button type="button" data-filter="desk">デスク収納</button>
+<button type="button" data-filter="basic">収納の基本</button>
+</nav></div></header>
+<section class="hero">
+<img src="assets/img/hero.webp" alt="整理されたキッチンの棚の写真" onerror="this.style.display='none'">
+<div class="hero-text"><h1>狭い部屋を、もっと広く使う。</h1>
+<p>サイズと仕様から選ぶ、失敗しない収納。</p></div>
+</section>
+<main class="wide">
+<div class="searchbox" role="search">
+<label class="sr" for="q">収納用品・記事を検索する</label>
+<input id="q" type="search" placeholder="収納用品・記事を検索する" autocomplete="off">
+<button id="qbtn" type="button" aria-label="検索">🔍 検索</button>
+</div>
+<p id="result-info" class="result-info" aria-live="polite"></p>
+<p id="no-result" class="no-result" hidden>該当する記事が見つかりません</p>
+<section id="categories"><h2>ジャンルから探す</h2><div class="catgrid"><button type="button" class="catcard" data-filter="kitchen"><img src="assets/img/cat-kitchen.webp" alt="キッチン収納のイメージ写真" loading="lazy" onerror="this.style.display='none'"><span class="catname">キッチン収納</span><span class="catdesc">シンク下・隙間・吊り戸棚。狭いキッチンの置き場所づくり。</span></button><button type="button" class="catcard" data-filter="washroom"><img src="assets/img/cat-washroom.webp" alt="洗面所収納のイメージ写真" loading="lazy" onerror="this.style.display='none'"><span class="catname">洗面所収納</span><span class="catdesc">洗濯機横と洗面台下。湿気に強い選び方。</span></button><button type="button" class="catcard" data-filter="entrance"><img src="assets/img/cat-entrance.webp" alt="玄関収納のイメージ写真" loading="lazy" onerror="this.style.display='none'"><span class="catname">玄関収納</span><span class="catdesc">靴と小物の置き場所。賃貸でもできる工夫。</span></button><button type="button" class="catcard" data-filter="desk"><img src="assets/img/cat-desk.webp" alt="デスク収納のイメージ写真" loading="lazy" onerror="this.style.display='none'"><span class="catname">デスク収納</span><span class="catdesc">狭い机を広く使う配置とケーブル整理。</span></button></div>
+<p class="showall"><button type="button" id="show-all">すべての記事を表示</button></p></section>
+<section id="recommended"><h2>おすすめ記事</h2><div class="grid rec-grid">
+<article class="acard wide" data-cat="basic" data-search="収納グッズで失敗しないための「測り方」入門 買う前に測るべき幅・奥行・高さと、出し入れの余白の考え方。 収納の基本">
+<a href="articles/measure-first.html"><img src="assets/img/measure-first.webp" alt="収納グッズで失敗しないための「測り方」入門のイメージ写真" loading="lazy" onerror="this.style.display='none'">
+<div class="acard-body"><span class="label">収納の基本</span><h3>収納グッズで失敗しないための「測り方」入門</h3><p>買う前に測るべき幅・奥行・高さと、出し入れの余白の考え方。</p><span class="read">記事を読む →</span></div></a></article><article class="acard " data-cat="kitchen" data-search="シンク下収納の選び方｜スライド式と引き出し式、どっちが向く？ 配管の位置で正解が変わります。タイプ別の向き・不向きを仕様で比較。 キッチン収納">
+<a href="articles/sink-under.html"><img src="assets/img/sink-under.webp" alt="シンク下収納の選び方｜スライド式と引き出し式、どっちが向く？のイメージ写真" loading="lazy" onerror="this.style.display='none'">
+<div class="acard-body"><span class="label">キッチン収納</span><h3>シンク下収納の選び方｜スライド式と引き出し式、どっちが向く？</h3><p>配管の位置で正解が変わります。タイプ別の向き・不向きを仕様で比較。</p><span class="read">記事を読む →</span></div></a></article><article class="acard " data-cat="kitchen" data-search="隙間ワゴンの選び方｜冷蔵庫横の10〜20cmを活かす 幅の選び方、キャスターの有無、耐荷重。狭いキッチンの定番を失敗なく選ぶ基準。 キッチン収納">
+<a href="articles/gap-wagon.html"><img src="assets/img/gap-wagon.webp" alt="隙間ワゴンの選び方｜冷蔵庫横の10〜20cmを活かすのイメージ写真" loading="lazy" onerror="this.style.display='none'">
+<div class="acard-body"><span class="label">キッチン収納</span><h3>隙間ワゴンの選び方｜冷蔵庫横の10〜20cmを活かす</h3><p>幅の選び方、キャスターの有無、耐荷重。狭いキッチンの定番を失敗なく選ぶ基準。</p><span class="read">記事を読む →</span></div></a></article><article class="acard " data-cat="kitchen" data-search="排気口カバーの選び方｜フラット型と傾斜型の違い コンロ奥の掃除をラクにする定番グッズ。形による違いとサイズ確認。 キッチン収納">
+<a href="articles/exhaust-cover.html"><img src="assets/img/exhaust-cover.webp" alt="排気口カバーの選び方｜フラット型と傾斜型の違いのイメージ写真" loading="lazy" onerror="this.style.display='none'">
+<div class="acard-body"><span class="label">キッチン収納</span><h3>排気口カバーの選び方｜フラット型と傾斜型の違い</h3><p>コンロ奥の掃除をラクにする定番グッズ。形による違いとサイズ確認。</p><span class="read">記事を読む →</span></div></a></article>
+</div></section>
+<section id="all-articles"><h2 class="all-title">記事一覧</h2>
+<section class="catsec" id="sec-kitchen" data-cat="kitchen"><h2>キッチン収納</h2><div class="grid"><article class="acard " data-cat="kitchen" data-search="シンク下収納の選び方｜スライド式と引き出し式、どっちが向く？ 配管の位置で正解が変わります。タイプ別の向き・不向きを仕様で比較。 キッチン収納">
+<a href="articles/sink-under.html"><img src="assets/img/sink-under.webp" alt="シンク下収納の選び方｜スライド式と引き出し式、どっちが向く？のイメージ写真" loading="lazy" onerror="this.style.display='none'">
+<div class="acard-body"><span class="label">キッチン収納</span><h3>シンク下収納の選び方｜スライド式と引き出し式、どっちが向く？</h3><p>配管の位置で正解が変わります。タイプ別の向き・不向きを仕様で比較。</p><span class="read">記事を読む →</span></div></a></article><article class="acard " data-cat="kitchen" data-search="隙間ワゴンの選び方｜冷蔵庫横の10〜20cmを活かす 幅の選び方、キャスターの有無、耐荷重。狭いキッチンの定番を失敗なく選ぶ基準。 キッチン収納">
+<a href="articles/gap-wagon.html"><img src="assets/img/gap-wagon.webp" alt="隙間ワゴンの選び方｜冷蔵庫横の10〜20cmを活かすのイメージ写真" loading="lazy" onerror="this.style.display='none'">
+<div class="acard-body"><span class="label">キッチン収納</span><h3>隙間ワゴンの選び方｜冷蔵庫横の10〜20cmを活かす</h3><p>幅の選び方、キャスターの有無、耐荷重。狭いキッチンの定番を失敗なく選ぶ基準。</p><span class="read">記事を読む →</span></div></a></article><article class="acard " data-cat="kitchen" data-search="排気口カバーの選び方｜フラット型と傾斜型の違い コンロ奥の掃除をラクにする定番グッズ。形による違いとサイズ確認。 キッチン収納">
+<a href="articles/exhaust-cover.html"><img src="assets/img/exhaust-cover.webp" alt="排気口カバーの選び方｜フラット型と傾斜型の違いのイメージ写真" loading="lazy" onerror="this.style.display='none'">
+<div class="acard-body"><span class="label">キッチン収納</span><h3>排気口カバーの選び方｜フラット型と傾斜型の違い</h3><p>コンロ奥の掃除をラクにする定番グッズ。形による違いとサイズ確認。</p><span class="read">記事を読む →</span></div></a></article><article class="acard " data-cat="kitchen" data-search="ケーブル収納の選び方｜熱と出し入れを考えた箱の選び方 電源タップやケーブルを入れる前に確認したい容量・放熱・出し口。 キッチン収納">
+<a href="articles/cable-storage.html"><img src="assets/img/cable-storage.webp" alt="ケーブル収納の選び方｜熱と出し入れを考えた箱の選び方のイメージ写真" loading="lazy" onerror="this.style.display='none'">
+<div class="acard-body"><span class="label">キッチン収納</span><h3>ケーブル収納の選び方｜熱と出し入れを考えた箱の選び方</h3><p>電源タップやケーブルを入れる前に確認したい容量・放熱・出し口。</p><span class="read">記事を読む →</span></div></a></article><article class="acard " data-cat="kitchen" data-search="吊り戸棚ボックスの選び方｜奥の物を忘れない収納 取っ手と高さの確認ポイント。奥の物を忘れない配置のコツ。 キッチン収納">
+<a href="articles/hanging-cabinet.html"><img src="assets/img/hanging-cabinet.webp" alt="吊り戸棚ボックスの選び方｜奥の物を忘れない収納のイメージ写真" loading="lazy" onerror="this.style.display='none'">
+<div class="acard-body"><span class="label">キッチン収納</span><h3>吊り戸棚ボックスの選び方｜奥の物を忘れない収納</h3><p>取っ手と高さの確認ポイント。奥の物を忘れない配置のコツ。</p><span class="read">記事を読む →</span></div></a></article><article class="acard " data-cat="kitchen" data-search="水切りラックの選び方｜狭いシンクでも置ける形 置き場所別タイプと、水の流れで選ぶ基準。 キッチン収納">
+<a href="articles/dish-rack.html"><img src="assets/img/dish-rack.webp" alt="水切りラックの選び方｜狭いシンクでも置ける形のイメージ写真" loading="lazy" onerror="this.style.display='none'">
+<div class="acard-body"><span class="label">キッチン収納</span><h3>水切りラックの選び方｜狭いシンクでも置ける形</h3><p>置き場所別タイプと、水の流れで選ぶ基準。</p><span class="read">記事を読む →</span></div></a></article><article class="acard " data-cat="kitchen" data-search="スポンジホルダーの選び方｜浮かせる収納でシンクを広く 取り付け方式と、水切れで選ぶ基準。 キッチン収納">
+<a href="articles/sponge-holder.html"><img src="assets/img/sponge-holder.webp" alt="スポンジホルダーの選び方｜浮かせる収納でシンクを広くのイメージ写真" loading="lazy" onerror="this.style.display='none'">
+<div class="acard-body"><span class="label">キッチン収納</span><h3>スポンジホルダーの選び方｜浮かせる収納でシンクを広く</h3><p>取り付け方式と、水切れで選ぶ基準。</p><span class="read">記事を読む →</span></div></a></article><article class="acard " data-cat="kitchen" data-search="冷蔵庫内収納の選び方｜奥の物を忘れない仕切り方 賞味期限切れを防ぐ配置とケース選び。 キッチン収納">
+<a href="articles/fridge-storage.html"><img src="assets/img/fridge-storage.webp" alt="冷蔵庫内収納の選び方｜奥の物を忘れない仕切り方のイメージ写真" loading="lazy" onerror="this.style.display='none'">
+<div class="acard-body"><span class="label">キッチン収納</span><h3>冷蔵庫内収納の選び方｜奥の物を忘れない仕切り方</h3><p>賞味期限切れを防ぐ配置とケース選び。</p><span class="read">記事を読む →</span></div></a></article></div></section>
+<section class="catsec" id="sec-washroom" data-cat="washroom"><h2>洗面所収納</h2><div class="grid"><article class="acard " data-cat="washroom" data-search="洗面所の隙間収納｜洗濯機横と洗面台下の活かし方 湿気対策とサイズ確認のポイント。 洗面所収納">
+<a href="articles/washroom.html"><img src="assets/img/washroom.webp" alt="洗面所の隙間収納｜洗濯機横と洗面台下の活かし方のイメージ写真" loading="lazy" onerror="this.style.display='none'">
+<div class="acard-body"><span class="label">洗面所収納</span><h3>洗面所の隙間収納｜洗濯機横と洗面台下の活かし方</h3><p>湿気対策とサイズ確認のポイント。</p><span class="read">記事を読む →</span></div></a></article></div></section>
+<section class="catsec" id="sec-entrance" data-cat="entrance"><h2>玄関収納</h2><div class="grid"><article class="acard " data-cat="entrance" data-search="玄関の隙間収納｜靴と小物の置き場所を作る 賃貸でも使える、狭い玄関の収納設計。 玄関収納">
+<a href="articles/entrance-storage.html"><img src="assets/img/entrance-storage.webp" alt="玄関の隙間収納｜靴と小物の置き場所を作るのイメージ写真" loading="lazy" onerror="this.style.display='none'">
+<div class="acard-body"><span class="label">玄関収納</span><h3>玄関の隙間収納｜靴と小物の置き場所を作る</h3><p>賃貸でも使える、狭い玄関の収納設計。</p><span class="read">記事を読む →</span></div></a></article></div></section>
+<section class="catsec" id="sec-desk" data-cat="desk"><h2>デスク収納</h2><div class="grid"><article class="acard " data-cat="desk" data-search="デスク周りの収納｜狭い机を広く使う配置のコツ モニター下と壁面を活かす配置。 デスク収納">
+<a href="articles/desk-storage.html"><img src="assets/img/desk-storage.webp" alt="デスク周りの収納｜狭い机を広く使う配置のコツのイメージ写真" loading="lazy" onerror="this.style.display='none'">
+<div class="acard-body"><span class="label">デスク収納</span><h3>デスク周りの収納｜狭い机を広く使う配置のコツ</h3><p>モニター下と壁面を活かす配置。</p><span class="read">記事を読む →</span></div></a></article></div></section>
+<section class="catsec" id="sec-basic" data-cat="basic"><h2>収納の基本</h2><div class="grid"><article class="acard " data-cat="basic" data-search="収納グッズで失敗しないための「測り方」入門 買う前に測るべき幅・奥行・高さと、出し入れの余白の考え方。 収納の基本">
+<a href="articles/measure-first.html"><img src="assets/img/measure-first.webp" alt="収納グッズで失敗しないための「測り方」入門のイメージ写真" loading="lazy" onerror="this.style.display='none'">
+<div class="acard-body"><span class="label">収納の基本</span><h3>収納グッズで失敗しないための「測り方」入門</h3><p>買う前に測るべき幅・奥行・高さと、出し入れの余白の考え方。</p><span class="read">記事を読む →</span></div></a></article></div></section>
+</section>
+<section class="policy"><h2>すきま暮らしの編集方針</h2>
+<ul>
+<li><strong>購入前にサイズを確認する</strong> — 幅・奥行・高さと、出し入れの余白まで含めて測ります。</li>
+<li><strong>耐荷重や素材などの仕様を比較する</strong> — 見た目だけでなく、数字と素材で比べます。</li>
+<li><strong>設置場所に合う商品を選ぶ</strong> — 配管・湿気・熱など、場所ごとの条件を先に確認します。</li>
+<li><strong>メリットだけでなく注意点も紹介する</strong> — 向かないケースも正直に書きます。</li>
+</ul></section>
+</main>
+<footer class="site-footer">
+<p class="fname">すきま暮らし｜狭い部屋の収納メモ</p>
+<p><a href="about.html">運営者情報</a>・<a href="privacy.html">プライバシーポリシー</a>・<a href="about.html">アフィリエイト広告について</a></p>
+<p class="credit">写真：Pexels（商用利用可のフリー素材）。掲載写真はイメージであり、特定商品の写真ではありません。</p>
+<p class="credit">当サイトはアフィリエイト広告（楽天アフィリエイト・A8.net・Amazonアソシエイト）を利用しています。商品リンクには「PR」と表示します。価格・仕様は掲載時点の確認に基づき、購入前に販売ページで最新情報をご確認ください。</p>
+</footer>
+<script src="app.js"></script>
+</body></html>
