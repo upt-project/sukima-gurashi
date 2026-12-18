@@ -44,3 +44,23 @@
     activeCat=null;input.value='';apply();
   });
 })();
+
+(function(){
+  var cards=[].slice.call(document.querySelectorAll('.pcard'));
+  if(!cards.length)return;
+  var pq=document.getElementById('pq'),fc=document.getElementById('f-cat'),fp=document.getElementById('f-price');
+  var info=document.getElementById('p-info'),none=document.getElementById('p-none');
+  function applyP(){
+    var q=(pq.value||'').trim().toLowerCase(),cat=fc.value,pr=fp.value,shown=0;
+    cards.forEach(function(c){
+      var okQ=!q||c.dataset.psearch.toLowerCase().indexOf(q)!==-1;
+      var okC=!cat||c.dataset.pcat===cat;
+      var okP=true;
+      if(pr){var a=pr.split('-'),v=+c.dataset.price;okP=v>0&&v>=+a[0]&&v<+a[1];}
+      var show=okQ&&okC&&okP;c.style.display=show?'':'none';if(show)shown++;
+    });
+    none.hidden=shown!==0;
+    info.textContent=(q||cat||pr)?shown+'件の商品が見つかりました':'';
+  }
+  [pq,fc,fp].forEach(function(el){el.addEventListener('input',applyP);el.addEventListener('change',applyP);});
+})();

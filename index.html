@@ -10,7 +10,11 @@
 <header class="site-header">
 <div class="header-inner">
 <a class="logo" href="index.html"><img src="assets/icon.png" alt="">すきま暮らし</a>
-<p class="catch">限られた暮らしの空間を、もっと快適に。</p>
+<div class="header-search"><div class="searchbox" role="search">
+<label class="sr" for="q">商品・記事を検索する</label>
+<input id="q" type="search" placeholder="商品・記事を検索する（例：シンク下、ソファ、冷蔵庫）" autocomplete="off">
+<button id="qbtn" type="button" aria-label="検索">🔍 検索</button>
+</div></div>
 <nav class="nav">
 <button type="button" data-filter="storage">収納・整理整頓</button>
 <button type="button" data-filter="daily">日用品・生活雑貨</button>
@@ -20,14 +24,9 @@
 <section class="hero">
 <img src="assets/img/hero.webp" alt="整理されたキッチンの棚の写真" onerror="this.style.display='none'">
 <div class="hero-text"><h1>限られた暮らしの空間を、もっと快適に。</h1>
-<p>収納・日用品・家具・家電を、サイズと仕様から選ぶ。購入前の疑問と失敗を減らすメディアです。</p></div>
+<p>商品を探しやすく、比較しやすく、選びやすく。収納・日用品・家具・家電をサイズと仕様から選ぶ情報メディアです（販売は外部サイト）。</p></div>
 </section>
 <main class="wide">
-<div class="searchbox" role="search">
-<label class="sr" for="q">商品・記事を検索する</label>
-<input id="q" type="search" placeholder="商品・記事を検索する（例：シンク下、ソファ、冷蔵庫）" autocomplete="off">
-<button id="qbtn" type="button" aria-label="検索">🔍 検索</button>
-</div>
 <p id="result-info" class="result-info" aria-live="polite"></p>
 <p id="no-result" class="no-result" hidden>該当する記事が見つかりません</p>
 <section id="categories"><h2>カテゴリーから探す</h2><div class="catgrid">
@@ -37,6 +36,100 @@
 <button type="button" class="catcard c-appliance" data-filter="appliance"><img src="assets/img/fridge-storage.webp" alt="家電のイメージ写真" loading="lazy" onerror="this.style.display='none'"><span class="catname">家電</span><span class="catdesc">一人暮らし向けを中心に、設置寸法と容量で選ぶ。</span></button>
 </div>
 <p class="showall"><button type="button" id="show-all">すべての記事を表示</button></p></section>
+<section id="products"><h2>今月のおすすめ商品（PR）</h2>
+<p class="shop-note">当サイトは情報メディアで、商品の販売は行っていません。購入・申し込みは外部サイト（楽天市場・各公式サイト）で行われます。価格は確認日時点の表示で、在庫・価格は変わるため購入前に販売ページでご確認ください。掲載写真はイメージであり、特定商品の写真ではありません。</p>
+<div class="filters" role="search">
+<label for="pq">商品検索</label><input id="pq" type="search" placeholder="商品名・用途・サイズ（例：幅15cm、洗濯、ソファ）" autocomplete="off">
+<label for="f-cat">カテゴリー</label><select id="f-cat"><option value="">すべて</option><option value="storage">収納・整理整頓</option><option value="daily">日用品・生活雑貨</option><option value="furniture">家具・インテリア</option><option value="appliance">家電</option></select>
+<label for="f-price">価格帯</label><select id="f-price"><option value="">すべて</option><option value="0-3000">〜3,000円</option><option value="3000-6000">3,000〜6,000円</option><option value="6000-999999">6,000円〜</option></select>
+</div>
+<p id="p-info" class="result-info" aria-live="polite"></p>
+<p id="p-none" class="no-result" hidden>条件に合う商品が見つかりませんでした。キーワードを変えるか、<a href="#categories">カテゴリー一覧</a>から探してみてください。</p>
+<div class="pgrid"><article class="pcard" data-pcat="storage" data-price="3380" data-psearch="CICADA 排気口カバー フラット（e-kit） 収納・整理整頓 60cm用・75cm用、高さ約2.5cmのフラット型。コンロ奥に置き場を作る。 キッチン コンロ 掃除 フラット">
+<img src="assets/img/exhaust-cover.webp" alt="CICADA 排気口カバー フラット（e-kit）のイメージ写真" loading="lazy" onerror="this.style.display='none'">
+<div class="pcard-body"><span class="label">収納・整理整頓</span> <span class="pr-chip">PR</span>
+<h3>CICADA 排気口カバー フラット（e-kit）</h3><p class="pprice">3,380円〜 <small>（2026年12月11日確認、購入前に販売ページで確認）</small></p>
+<p class="pfeat">60cm用・75cm用、高さ約2.5cmのフラット型。コンロ奥に置き場を作る。</p>
+<div class="pbtns"><a class="detail-btn" href="articles/exhaust-cover.html">選び方・詳細を見る</a>
+<a class="buy-btn" href="https://a.r10.to/hPsjPT" target="_blank" rel="nofollow sponsored noopener">楽天市場で見る（外部サイト）</a></div></div></article>
+<article class="pcard" data-pcat="storage" data-price="2980" data-psearch="伸縮スライドボックス Fitslider（e-kit） 収納・整理整頓 幅が伸縮するスライド式。高さ約6cm、浅い引き出しとして使う。 シンク下 キッチン スライド 配管">
+<img src="assets/img/sink-under.webp" alt="伸縮スライドボックス Fitslider（e-kit）のイメージ写真" loading="lazy" onerror="this.style.display='none'">
+<div class="pcard-body"><span class="label">収納・整理整頓</span> <span class="pr-chip">PR</span>
+<h3>伸縮スライドボックス Fitslider（e-kit）</h3><p class="pprice">2,980円〜 <small>（2026年12月11日確認、購入前に販売ページで確認）</small></p>
+<p class="pfeat">幅が伸縮するスライド式。高さ約6cm、浅い引き出しとして使う。</p>
+<div class="pbtns"><a class="detail-btn" href="articles/sink-under.html">選び方・詳細を見る</a>
+<a class="buy-btn" href="https://a.r10.to/hFE1VP" target="_blank" rel="nofollow sponsored noopener">楽天市場で見る（外部サイト）</a></div></div></article>
+<article class="pcard" data-pcat="storage" data-price="5660" data-psearch="すきま収納ワゴン mottole MTL-S015 収納・整理整頓 幅15×奥行46.9×高さ85.5cm、キャスター付き4段。冷蔵庫横の隙間に。 隙間 ワゴン 冷蔵庫横 幅15cm キャスター">
+<img src="assets/img/gap-wagon.webp" alt="すきま収納ワゴン mottole MTL-S015のイメージ写真" loading="lazy" onerror="this.style.display='none'">
+<div class="pcard-body"><span class="label">収納・整理整頓</span> <span class="pr-chip">PR</span>
+<h3>すきま収納ワゴン mottole MTL-S015</h3><p class="pprice">5,660円 <small>（2026年12月14日確認、購入前に販売ページで確認）</small></p>
+<p class="pfeat">幅15×奥行46.9×高さ85.5cm、キャスター付き4段。冷蔵庫横の隙間に。</p>
+<div class="pbtns"><a class="detail-btn" href="articles/gap-wagon.html">選び方・詳細を見る</a>
+<a class="buy-btn" href="https://a.r10.to/hgcGYj" target="_blank" rel="nofollow sponsored noopener">楽天市場で見る（外部サイト）</a></div></div></article>
+<article class="pcard" data-pcat="daily" data-price="10999" data-psearch="燕三条水切りラック シンク上スリム 日用品・生活雑貨 幅85〜104×奥行19×高さ46cmのシンク上タイプ、かご2個。 水切り シンク上 キッチン">
+<img src="assets/img/dish-rack.webp" alt="燕三条水切りラック シンク上スリムのイメージ写真" loading="lazy" onerror="this.style.display='none'">
+<div class="pcard-body"><span class="label">日用品・生活雑貨</span> <span class="pr-chip">PR</span>
+<h3>燕三条水切りラック シンク上スリム</h3><p class="pprice">10,999円 <small>（2026年12月14日確認、購入前に販売ページで確認）</small></p>
+<p class="pfeat">幅85〜104×奥行19×高さ46cmのシンク上タイプ、かご2個。</p>
+<div class="pbtns"><a class="detail-btn" href="articles/dish-rack.html">選び方・詳細を見る</a>
+<a class="buy-btn" href="https://a.r10.to/h55GFd" target="_blank" rel="nofollow sponsored noopener">楽天市場で見る（外部サイト）</a></div></div></article>
+<article class="pcard" data-pcat="storage" data-price="5180" data-psearch="隠せる調味料ラック（幅11.5cm） 収納・整理整頓 幅11.5cmのスリムタイプ。コンロ横など狭い場所に。 調味料 コンロ横 スリム 幅11.5cm">
+<img src="assets/img/fridge-storage.webp" alt="隠せる調味料ラック（幅11.5cm）のイメージ写真" loading="lazy" onerror="this.style.display='none'">
+<div class="pcard-body"><span class="label">収納・整理整頓</span> <span class="pr-chip">PR</span>
+<h3>隠せる調味料ラック（幅11.5cm）</h3><p class="pprice">5,180円〜 <small>（2026年12月14日確認、購入前に販売ページで確認）</small></p>
+<p class="pfeat">幅11.5cmのスリムタイプ。コンロ横など狭い場所に。</p>
+<div class="pbtns"><a class="detail-btn" href="articles/spice-rack.html">選び方・詳細を見る</a>
+<a class="buy-btn" href="https://a.r10.to/hg2SDr" target="_blank" rel="nofollow sponsored noopener">楽天市場で見る（外部サイト）</a></div></div></article>
+<article class="pcard" data-pcat="daily" data-price="2480" data-psearch="ランドリーバスケット スリム バンブー製（アジア工房） 日用品・生活雑貨 幅約19cm・40L、蓋付き。洗濯機横の20cm前後の隙間に。 洗濯 ランドリー 洗面所 スリム">
+<img src="assets/img/cat-washroom.webp" alt="ランドリーバスケット スリム バンブー製（アジア工房）のイメージ写真" loading="lazy" onerror="this.style.display='none'">
+<div class="pcard-body"><span class="label">日用品・生活雑貨</span> <span class="pr-chip">PR</span>
+<h3>ランドリーバスケット スリム バンブー製（アジア工房）</h3><p class="pprice">2,480円〜 <small>（2026年12月11日確認、購入前に販売ページで確認）</small></p>
+<p class="pfeat">幅約19cm・40L、蓋付き。洗濯機横の20cm前後の隙間に。</p>
+<div class="pbtns"><a class="detail-btn" href="articles/slim-laundry-basket.html">選び方・詳細を見る</a>
+<a class="buy-btn" href="https://a.r10.to/h90BSU" target="_blank" rel="nofollow sponsored noopener">楽天市場で見る（外部サイト）</a></div></div></article>
+<article class="pcard" data-pcat="furniture" data-price="2780" data-psearch="シューズラック 3段 スリム（リビングート） 家具・インテリア 幅45×奥行17.5×高さ60.5cm、3段で6足前後が目安。 玄関 靴 シューズラック スリム">
+<img src="assets/img/entrance-storage.webp" alt="シューズラック 3段 スリム（リビングート）のイメージ写真" loading="lazy" onerror="this.style.display='none'">
+<div class="pcard-body"><span class="label">家具・インテリア</span> <span class="pr-chip">PR</span>
+<h3>シューズラック 3段 スリム（リビングート）</h3><p class="pprice">2,780円 <small>（2026年12月11日確認、購入前に販売ページで確認）</small></p>
+<p class="pfeat">幅45×奥行17.5×高さ60.5cm、3段で6足前後が目安。</p>
+<div class="pbtns"><a class="detail-btn" href="articles/slim-shoe-rack.html">選び方・詳細を見る</a>
+<a class="buy-btn" href="https://a.r10.to/h4BytZ" target="_blank" rel="nofollow sponsored noopener">楽天市場で見る（外部サイト）</a></div></div></article>
+<article class="pcard" data-pcat="storage" data-price="688" data-psearch="吊り戸棚ボックス（リビングート） 収納・整理整頓 幅12.8・18.5・24cmの取っ手付き。戸棚の内寸に組み合わせる。 吊り戸棚 キッチン ボックス">
+<img src="assets/img/hanging-cabinet.webp" alt="吊り戸棚ボックス（リビングート）のイメージ写真" loading="lazy" onerror="this.style.display='none'">
+<div class="pcard-body"><span class="label">収納・整理整頓</span> <span class="pr-chip">PR</span>
+<h3>吊り戸棚ボックス（リビングート）</h3><p class="pprice">688円〜 <small>（2026年12月11日確認、購入前に販売ページで確認）</small></p>
+<p class="pfeat">幅12.8・18.5・24cmの取っ手付き。戸棚の内寸に組み合わせる。</p>
+<div class="pbtns"><a class="detail-btn" href="articles/hanging-cabinet.html">選び方・詳細を見る</a>
+<a class="buy-btn" href="https://a.r10.to/h9gWBI" target="_blank" rel="nofollow sponsored noopener">楽天市場で見る（外部サイト）</a></div></div></article>
+<article class="pcard" data-pcat="daily" data-price="2140" data-psearch="ケーブルボックス Lサイズ（マストブランシェ） 日用品・生活雑貨 蓋付き・小窓付き。発熱の大きい機器は入れない。 ケーブル デスク 電源タップ">
+<img src="assets/img/cable-storage.webp" alt="ケーブルボックス Lサイズ（マストブランシェ）のイメージ写真" loading="lazy" onerror="this.style.display='none'">
+<div class="pcard-body"><span class="label">日用品・生活雑貨</span> <span class="pr-chip">PR</span>
+<h3>ケーブルボックス Lサイズ（マストブランシェ）</h3><p class="pprice">2,140円 <small>（2026年12月11日確認、購入前に販売ページで確認）</small></p>
+<p class="pfeat">蓋付き・小窓付き。発熱の大きい機器は入れない。</p>
+<div class="pbtns"><a class="detail-btn" href="articles/cable-storage.html">選び方・詳細を見る</a>
+<a class="buy-btn" href="https://a.r10.to/hPoBNZ" target="_blank" rel="nofollow sponsored noopener">楽天市場で見る（外部サイト）</a></div></div></article>
+<article class="pcard" data-pcat="furniture" data-price="10880" data-psearch="Nijakise 1人掛け圧縮ソファ オットマン付 家具・インテリア 圧縮タイプ。幅・座面高・復元時寸法は販売ページで確認。 ソファ 1人掛け 圧縮 家具">
+<img src="assets/img/cat-entrance.webp" alt="Nijakise 1人掛け圧縮ソファ オットマン付のイメージ写真" loading="lazy" onerror="this.style.display='none'">
+<div class="pcard-body"><span class="label">家具・インテリア</span> <span class="pr-chip">PR</span>
+<h3>Nijakise 1人掛け圧縮ソファ オットマン付</h3><p class="pprice">10,880円 <small>（2026年12月18日確認、購入前に販売ページで確認）</small></p>
+<p class="pfeat">圧縮タイプ。幅・座面高・復元時寸法は販売ページで確認。</p>
+<div class="pbtns"><a class="detail-btn" href="articles/compact-sofa.html">選び方・詳細を見る</a>
+<a class="buy-btn" href="https://hb.afl.rakuten.co.jp/ichiba/5b1999de.dd29068a.5b1999df.d18ff6a6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnewsakae%2F1608ty05%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIn0%253D&rafmid=0106" target="_blank" rel="nofollow sponsored noopener">楽天市場で見る（外部サイト）</a></div></div></article>
+<article class="pcard" data-pcat="appliance" data-price="4082" data-psearch="プレミアムウォーター（宅配ウォーターサーバー） 家電 天然水の定期配送。最低利用期間・解約条件を先に確認。 ウォーターサーバー キッチン 家電">
+<img src="assets/img/cat-kitchen.webp" alt="プレミアムウォーター（宅配ウォーターサーバー）のイメージ写真" loading="lazy" onerror="this.style.display='none'">
+<div class="pcard-body"><span class="label">家電</span> <span class="pr-chip">PR</span>
+<h3>プレミアムウォーター（宅配ウォーターサーバー）</h3><p class="pprice">月4,082円〜 <small>（2026年12月14日確認、購入前に販売ページで確認）</small></p>
+<p class="pfeat">天然水の定期配送。最低利用期間・解約条件を先に確認。</p>
+<div class="pbtns"><a class="detail-btn" href="articles/water-server.html">選び方・詳細を見る</a>
+<a class="buy-btn" href="https://px.a8.net/svt/ejp?a8mat=4BIO5L+4NW9DE+2NB4+6G4HE" target="_blank" rel="nofollow sponsored noopener">公式サイトで見る（外部サイト）</a></div></div></article>
+<article class="pcard" data-pcat="storage" data-price="0" data-psearch="ドッとあ～るコンテナ（トランクルーム） 収納・整理整頓 屋外型・屋内型、24時間利用可能と案内。対応エリア要確認。 トランクルーム 保管 引っ越し">
+<img src="assets/img/cat-entrance.webp" alt="ドッとあ～るコンテナ（トランクルーム）のイメージ写真" loading="lazy" onerror="this.style.display='none'">
+<div class="pcard-body"><span class="label">収納・整理整頓</span> <span class="pr-chip">PR</span>
+<h3>ドッとあ～るコンテナ（トランクルーム）</h3><p class="pprice">月額は店舗・広さによる <small>（2026年12月18日確認、購入前に販売ページで確認）</small></p>
+<p class="pfeat">屋外型・屋内型、24時間利用可能と案内。対応エリア要確認。</p>
+<div class="pbtns"><a class="detail-btn" href="articles/trunk-room.html">選び方・詳細を見る</a>
+<a class="buy-btn" href="https://px.a8.net/svt/ejp?a8mat=4BITNM+9B72CY+3YJ4+609HT" target="_blank" rel="nofollow sponsored noopener">公式サイトで見る（外部サイト）</a></div></div></article>
+</div></section>
 <section id="worry"><h2>悩みから探す</h2><div class="worrygrid">
 <a href="articles/sink-under.html">狭いキッチンを使いやすくしたい<span>シンク下・隙間・吊り戸棚の選び方</span></a>
 <a href="articles/measure-first.html">部屋を広く使いたい<span>買う前に測る幅・奥行き・余白の考え方</span></a>
@@ -50,7 +143,7 @@
 <article class="acard" data-cat="daily" data-search="掃除道具の選び方 長さと収納場所 日用品 生活雑貨"><a href="articles/cleaning-tools.html"><img src="assets/img/hero.webp" alt="掃除道具のイメージ写真" loading="lazy" onerror="this.style.display='none'"><div class="acard-body"><span class="label">日用品・生活雑貨</span><h3>掃除道具の選び方｜長さと収納場所で選ぶ</h3><p>しまう場所を決めてから選ぶと散らかりません。</p><span class="read">記事を読む →</span></div></a></article>
 <article class="acard" data-cat="appliance" data-search="一人暮らし向け冷蔵庫 設置寸法 搬入経路 家電"><a href="articles/single-fridge.html"><img src="assets/img/fridge-storage.webp" alt="冷蔵庫のイメージ写真" loading="lazy" onerror="this.style.display='none'"><div class="acard-body"><span class="label">家電</span><h3>一人暮らし向け冷蔵庫の選び方｜設置寸法と搬入経路で選ぶ</h3><p>100〜200L目安。容量より寸法から絞り込む。</p><span class="read">記事を読む →</span></div></a></article>
 </div></section>
-<section id="recommended"><h2>おすすめ記事</h2><div class="grid rec-grid">
+<section id="recommended"><h2>人気商品・記事</h2><div class="grid rec-grid">
 <article class="acard wide" data-cat="basic" data-search="収納グッズで失敗しないための「測り方」入門 買う前に測るべき幅・奥行・高さと、出し入れの余白の考え方。 収納の基本">
 <a href="articles/measure-first.html"><img src="assets/img/measure-first.webp" alt="収納グッズで失敗しないための「測り方」入門のイメージ写真" loading="lazy" onerror="this.style.display='none'">
 <div class="acard-body"><span class="label">収納の基本</span><h3>収納グッズで失敗しないための「測り方」入門</h3><p>買う前に測るべき幅・奥行・高さと、出し入れの余白の考え方。</p><span class="read">記事を読む →</span></div></a></article><article class="acard " data-cat="kitchen" data-search="シンク下収納の選び方｜スライド式と引き出し式、どっちが向く？ 配管の位置で正解が変わります。タイプ別の向き・不向きを仕様で比較。 キッチン収納">
