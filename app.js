@@ -1,7 +1,7 @@
 (function(){
   var cards=[].slice.call(document.querySelectorAll('#all-articles .acard'));
   var secs=[].slice.call(document.querySelectorAll('.catsec'));
-  var input=document.getElementById('q');
+  var input=document.getElementById('q'); if(!input||!cards.length)return;
   var info=document.getElementById('result-info');
   var none=document.getElementById('no-result');
   var rec=document.getElementById('recommended');
@@ -34,6 +34,7 @@
   input.addEventListener('keydown',function(e){
     if(e.key==='Enter'){apply();document.getElementById('all-articles').scrollIntoView({behavior:'smooth'});}
   });
+  apply();
   [].slice.call(document.querySelectorAll('[data-filter]')).forEach(function(b){
     b.addEventListener('click',function(){
       activeCat=b.dataset.filter;apply();
@@ -62,5 +63,5 @@
     none.hidden=shown!==0;
     info.textContent=(q||cat||pr)?shown+'件の商品が見つかりました':'';
   }
-  [pq,fc,fp].forEach(function(el){el.addEventListener('input',applyP);el.addEventListener('change',applyP);});
+  var qs=new URLSearchParams(location.search).get('q'); if(qs&&pq)pq.value=qs; applyP(); [pq,fc,fp].forEach(function(el){if(el){el.addEventListener('input',applyP);el.addEventListener('change',applyP);}});
 })();
