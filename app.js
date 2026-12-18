@@ -11,7 +11,7 @@
     var q=(input.value||'').trim().toLowerCase();
     var shown=0;
     cards.forEach(function(c){
-      var okCat=!activeCat||c.dataset.cat===activeCat;
+      var groups={storage:['kitchen','washroom','entrance','desk','basic'],daily:['daily'],furniture:['furniture'],appliance:['appliance']};var okCat=!activeCat||c.dataset.cat===activeCat||(groups[activeCat]&&groups[activeCat].indexOf(c.dataset.cat)!==-1);
       var okQ=!q||c.dataset.search.toLowerCase().indexOf(q)!==-1;
       var show=okCat&&okQ;
       c.style.display=show?'':'none';
