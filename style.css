@@ -193,11 +193,11 @@ table.compare th,table.compare td{border:1px solid var(--line);padding:10px;text
 .site-header .searchbox button{background:#fff;color:var(--ink);border-left:1px solid #e8e4dc;padding:0 22px;font-size:14px;font-weight:600}
 .site-header .searchbox button:hover{background:#f7f5f0}
 .global-nav{background:#fff;border-top:1px solid #f0ece2}
-.global-nav-inner{max-width:1100px;margin:0 auto;padding:0 20px;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.global-nav-inner{max-width:1100px;margin:0 auto;padding:10px 20px;display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .global-nav-inner::-webkit-scrollbar{display:none}
-.global-nav a{color:var(--ink);text-decoration:none;font-size:14px;font-weight:500;line-height:1.5;padding:11px 14px 9px;white-space:nowrap;border-bottom:2px solid transparent}
-.global-nav a:hover{color:var(--accent-d);border-bottom-color:#c9d8c6}
-.global-nav a.active{color:var(--accent-d);font-weight:700;border-bottom-color:var(--accent)}
+.global-nav a,.global-nav a:link,.global-nav a:visited{color:var(--ink);text-decoration:none;font-size:14px;font-weight:600;line-height:1.5;padding:8px 16px;white-space:nowrap;background:#faf8f3;border:1px solid #e3ddd0;border-radius:8px}
+.global-nav a:hover{color:var(--ink);background:#f1ebdd;border-color:#d8cfba}
+.global-nav a.active{color:#fff;background:var(--accent);border-color:var(--accent);font-weight:700}
 .page-head{max-width:760px;margin:0 auto;padding:28px 20px 0;text-align:left}
 .page-head h1{font-size:24px;margin:0 0 4px}
 .page-head .tag{margin:0}
@@ -214,7 +214,7 @@ table.compare th,table.compare td{border:1px solid var(--line);padding:10px;text
  .site-header .logo{font-size:20px}
  .site-header .logo img{width:32px;height:32px}
  .site-header .header-search{order:3;flex-basis:100%;max-width:none}
- .global-nav-inner{padding:0 8px}
- .global-nav a{padding:10px 10px 8px}
+ .global-nav-inner{padding:10px 12px;gap:8px}
+ .global-nav a{padding:8px 14px}
  .site-footer{padding:28px 16px 36px}
 }
